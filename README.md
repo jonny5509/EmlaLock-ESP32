@@ -1,5 +1,7 @@
 # EmlaLock ESP32 Dashboard
 
+[![Downloads](https://img.shields.io/github/downloads/jonny5509/EmlaLock-ESP32/total?label=downloads)](https://github.com/jonny5509/EmlaLock-ESP32/releases) [![Version](https://img.shields.io/github/v/release/jonny5509/EmlaLock-ESP32?display_name=tag&sort=semver)](https://github.com/jonny5509/EmlaLock-ESP32/releases/latest)
+
 ESP32 dashboard for [EmlaLock](https://www.emlalock.com), inspired by the style/flow of [jonny5509/emlalock-esp321](https://github.com/jonny5509/emlalock-esp321), using the EmlaLock API (`https://api.emlalock.com`).
 
 Features:
